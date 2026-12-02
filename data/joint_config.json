@@ -1,0 +1,162 @@
+[
+  {
+    "id": "J1",
+    "parent": "Base",
+    "child": "Waist",
+    "point_B": [
+      0.0,
+      0.0,
+      4.0
+    ],
+    "axis_B": [
+      3.788229792908324e-16,
+      3.001962477845522e-17,
+      1.0
+    ],
+    "pair_faces": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "axis_distance_mm": 2.5866459321421244e-12,
+    "geometry_confirmed": true,
+    "active_drive_confirmed": false,
+    "movable_on_hardware": null,
+    "limits_deg": null,
+    "limit_source": null,
+    "zero_deg": 0
+  },
+  {
+    "id": "J2",
+    "parent": "Waist",
+    "child": "Arm 01",
+    "point_B": [
+      21.93567288927052,
+      6.026139302653334,
+      97.780000000001
+    ],
+    "axis_B": [
+      -0.9249791632054306,
+      0.3800178254184682,
+      2.849040158198247e-17
+    ],
+    "pair_faces": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "axis_distance_mm": 2.039840973991927e-12,
+    "geometry_confirmed": true,
+    "active_drive_confirmed": false,
+    "movable_on_hardware": null,
+    "limits_deg": null,
+    "limit_source": null,
+    "zero_deg": 0
+  },
+  {
+    "id": "J3",
+    "parent": "Arm 01",
+    "child": "Arm 02",
+    "point_B": [
+      -23.15667387654996,
+      -63.73238096997799,
+      185.70877295017672
+    ],
+    "axis_B": [
+      -0.9249791632054303,
+      0.38001782541846885,
+      1.5380442054727705e-15
+    ],
+    "pair_faces": [
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "axis_distance_mm": 1.4672594726142343e-12,
+    "geometry_confirmed": true,
+    "active_drive_confirmed": false,
+    "movable_on_hardware": null,
+    "limits_deg": null,
+    "limit_source": null,
+    "zero_deg": 0
+  },
+  {
+    "id": "J4",
+    "parent": "Arm 02",
+    "child": "Arm 03",
+    "point_B": [
+      -14.731179913904214,
+      -60.85513079373609,
+      247.0227449412988
+    ],
+    "axis_B": [
+      0.06859174769168641,
+      0.16695516141325198,
+      0.9835756942025741
+    ],
+    "pair_faces": [
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "axis_distance_mm": 6.585148213826685e-14,
+    "geometry_confirmed": true,
+    "active_drive_confirmed": false,
+    "movable_on_hardware": null,
+    "limits_deg": null,
+    "limit_source": null,
+    "zero_deg": 0
+  },
+  {
+    "id": "J5",
+    "parent": "Arm 03",
+    "child": "GRIPPER ASSEMBLED",
+    "point_B": [
+      0.29335473190306516,
+      -61.11697732650515,
+      304.56578325038424
+    ],
+    "axis_B": [
+      -0.9247465359578468,
+      0.38058354093958624,
+      -0.00011224904830863403
+    ],
+    "pair_faces": [
+      [
+        5,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "axis_distance_mm": 1.907525030035262e-14,
+    "geometry_confirmed": true,
+    "active_drive_confirmed": false,
+    "movable_on_hardware": null,
+    "limits_deg": null,
+    "limit_source": null,
+    "zero_deg": 0
+  }
+]
